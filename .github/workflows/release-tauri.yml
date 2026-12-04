@@ -81,8 +81,8 @@ jobs:
           releaseBody: |
             Bản cập nhật JPOS v__VERSION__.
 
-            - Sửa luồng đăng ký mới để mở màn nạp gói sau khi tạo thành viên và gắn thẻ.
-            - Dùng chung luồng tiền mặt, chuyển khoản QR và thử lại đơn nạp gói.
+            - Thêm chủ đề Giáng sinh đồng bộ với JPULSE trong cấu hình biên lai.
+            - Thêm họa tiết đơn sắc và hình B.Duck 30 × 30 mm trước lời cảm ơn cuối biên lai.
 
             Ứng dụng JPOS sẽ tự kiểm tra, xác thực chữ ký và cài đặt bản phát hành này.
           generateReleaseNotes: false
