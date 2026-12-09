@@ -192,12 +192,14 @@ const ReceiptDocument: React.FC<ReceiptDocumentProps> = ({
                 overflowWrap: "anywhere",
                 position: isChristmas ? "relative" : undefined,
                 isolation: isChristmas ? "isolate" : undefined,
+                paintOrder: isChristmas ? "stroke fill" : undefined,
+                WebkitTextStroke: isChristmas ? "1.2px #fff" : undefined,
             }}
         >
             {isChristmas && (
                 // eslint-disable-next-line @next/next/no-img-element
                 <img
-                    src={`${CHRISTMAS_ASSET_PATH}/decorations.svg`}
+                    src={`${CHRISTMAS_ASSET_PATH}/decorations.svg#weight-${100 * Math.round(fontWeights.decoration / 100)}`}
                     alt=""
                     style={{ position: "absolute", inset: 0, width: "100%", height: "100%", zIndex: -1, pointerEvents: "none" }}
                 />

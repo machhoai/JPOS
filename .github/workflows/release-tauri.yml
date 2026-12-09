@@ -81,8 +81,8 @@ jobs:
           releaseBody: |
             Bản cập nhật JPOS v__VERSION__.
 
-            - Thêm chủ đề Giáng sinh đồng bộ với JPULSE trong cấu hình biên lai.
-            - Thêm họa tiết đơn sắc và hình B.Duck 30 × 30 mm trước lời cảm ơn cuối biên lai.
+            - Mục Hoa văn chủ đề điều chỉnh được độ đậm của họa tiết Giáng sinh.
+            - Họa tiết Giáng sinh dùng chấm đen để hiện rõ hơn khi in nhiệt.
 
             Ứng dụng JPOS sẽ tự kiểm tra, xác thực chữ ký và cài đặt bản phát hành này.
           generateReleaseNotes: false

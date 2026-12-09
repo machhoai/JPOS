@@ -52,7 +52,7 @@ const FONT_WEIGHT_FIELDS: Array<{
         { key: "invoiceQrHint", label: "Chú thích QR hóa đơn", description: "Thông tin hướng dẫn dưới mã QR" },
         { key: "themeMessage", label: "Câu chủ đề", description: "Câu chúc theo dịp lễ đang chọn" },
         { key: "footer", label: "Hậu mãi & cảm ơn", description: "Nội dung ở cuối biên lai" },
-        { key: "decoration", label: "Hoa văn chủ đề", description: "Ngôi sao, hình thoi trang trí" },
+        { key: "decoration", label: "Hoa văn chủ đề", description: "Điều chỉnh độ đậm của họa tiết trang trí" },
     ];
 
 export default function ReceiptSettingsPage() {
